@@ -1,0 +1,17 @@
+{
+  "base": {
+    "project": "some project",
+    "environment": "some env",
+    "comment": "some comment",
+    "reportLink": "",
+    "language": "ru",
+    "messenger": "telegram",
+    "allureFolder": "build/allure-report/",
+    "enableChart": true
+  },
+  "telegram": {
+    "token": "9077088351:AAG9HxWN2KMkQ_xdW8maR5UxJMSxQj04ny4",
+    "chat": "516258604",
+    "replyTo": ""
+  }
+}

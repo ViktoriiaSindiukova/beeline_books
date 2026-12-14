@@ -38,14 +38,6 @@ public class BaseTest {
 
         addBrowserOptions(browser);
 
-        System.out.println("=== SELENIDE CONFIG ===");
-        System.out.println("browser: " + browser);
-        System.out.println("browserVersion: [" + browserVersion + "]");
-        System.out.println("remote is set: " + (remote != null && !remote.isBlank()));
-        System.out.println("headless: " + headless);
-        System.out.println("browserSize: " + browserSize);
-        System.out.println("capabilities: " + browserCapabilities.asMap());
-
         SelenideLogger.addListener(
                 "Allure", new AllureSelenide()
                         .screenshots(true)
