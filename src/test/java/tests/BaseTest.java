@@ -32,11 +32,19 @@ public class BaseTest {
         browser = System.getProperty("browser", "chrome");
         browserSize = System.getProperty("browserSize","1920x1080");
         baseUrl = System.getProperty("baseUrl", "https://books.beeline.ru");
-        //remote = System.getProperty("remoteUrl", "https://user1:1234@selenoid.qa.guru/wd/hub");
+        remote = System.getProperty("remoteUrl", "https://user1:1234@selenoid.qa.guru/wd/hub");
         browserVersion = System.getProperty("browserVersion", "");
         headless = Boolean.parseBoolean(System.getProperty("headless", "false"));
 
         addBrowserOptions(browser);
+
+        System.out.println("=== SELENIDE CONFIG ===");
+        System.out.println("browser: " + browser);
+        System.out.println("browserVersion: [" + browserVersion + "]");
+        System.out.println("remote is set: " + (remote != null && !remote.isBlank()));
+        System.out.println("headless: " + headless);
+        System.out.println("browserSize: " + browserSize);
+        System.out.println("capabilities: " + browserCapabilities.asMap());
 
         SelenideLogger.addListener(
                 "Allure", new AllureSelenide()
